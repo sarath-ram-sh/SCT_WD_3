@@ -1,0 +1,139 @@
+/* General styling */
+body {
+  margin: 0;
+  font-family: 'Orbitron', sans-serif;
+  background-color: #0c0c0c;
+  color: white;
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* Background only for home screen */
+.background {
+  background: url('93f5e5c6-f14b-47f2-ac0f-e006238c055f.png') no-repeat center center/cover;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.home-content {
+  text-align: center;
+  background: rgba(0, 0, 0, 0.6);
+  padding: 40px 60px;
+  border-radius: 20px;
+  border: 2px solid #00ffea;
+  box-shadow: 0 0 25px #00ffea;
+}
+
+.title {
+  font-size: 3rem;
+  color: #00ffea;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  font-size: 1.5rem;
+  margin-bottom: 30px;
+}
+
+.buttons button {
+  background: linear-gradient(90deg, #00ffea, #0077ff);
+  color: #000;
+  font-size: 1rem;
+  padding: 10px 20px;
+  margin: 10px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.buttons button:hover {
+  background: linear-gradient(90deg, #0077ff, #00ffea);
+  transform: scale(1.1);
+}
+
+/* Hide/Show */
+.hidden {
+  display: none;
+}
+
+/* Game screen */
+#game-screen {
+  text-align: center;
+  padding-top: 50px;
+  background-color: #111;
+  height: 100vh;
+}
+
+.mode-title {
+  font-size: 1.8rem;
+  color: #00ffea;
+  margin-bottom: 20px;
+}
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(3, 120px);
+  grid-template-rows: repeat(3, 120px);
+  gap: 10px;
+  justify-content: center;
+  margin: 30px auto;
+}
+
+.cell {
+  width: 120px;
+  height: 120px;
+  background: #1a1a1a;
+  border: 2px solid #00ffea;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 3rem;
+  color: #00ffea;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.cell:hover {
+  background: #00ffea33;
+}
+
+.status {
+  font-size: 1.3rem;
+  margin: 20px;
+  color: #00ffea;
+}
+
+.restart {
+  background: #00ffea;
+  color: #000;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.restart:hover {
+  background: #0077ff;
+  color: #fff;
+}
+
+/* Winner cell glow effect */
+.winner {
+  color: #ff1e1e !important;
+  animation: flash 0.6s infinite alternate;
+  text-shadow: 0 0 15px #ff0000, 0 0 25px #ff0044;
+}
+
+@keyframes flash {
+  from {
+    background-color: #1a1a1a;
+  }
+  to {
+    background-color: #ff000020;
+  }
+}
